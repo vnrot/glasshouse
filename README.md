@@ -62,7 +62,7 @@ occasional self-check rather than a scraper.
 ```bash
 osint-audit linkability real_name_handle throwaway99 my.email.prefix
 ```
-Purely local string comparison — no network call — estimating how easily an
+Purely local string comparison, no network call, estimating how easily an
 observer could connect accounts you intend to keep separate.
 
 ### Generate data-broker opt-out letters
@@ -70,7 +70,7 @@ observer could connect accounts you intend to keep separate.
 osint-audit optout-letters --name "Jane Doe" --email jane@example.com --report ~/optout.html
 ```
 Drafts removal-request letters for known people-search sites, linked to each
-site's real opt-out form. Nothing is submitted automatically — you review and
+site's real opt-out form. Nothing is submitted automatically, you review and
 send each one yourself.
 
 ## What this tool deliberately does NOT do
@@ -79,7 +79,7 @@ send each one yourself.
 - It will not check breach status by email against paid/gated APIs that would
   require an account or API key (you can wire your own key in if you want that,
   see `osint_audit/username_checker.py` and extend from there).
-- It will not store a history of past scans anywhere — each report is a
+- It will not store a history of past scans anywhere - each report is a
   standalone file you control.
 
 ## Extending it
