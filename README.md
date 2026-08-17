@@ -1,4 +1,4 @@
-# osint-self-audit
+# glasshouse
 
 A local-first, **free, open-source, account-free** command-line tool to audit your
 own public digital footprint on Linux (also runs fine on macOS/Windows via Python).
