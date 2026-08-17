@@ -13,8 +13,8 @@ own exposure is what a stalker uses to find someone else's. This project makes
 that misuse structurally harder rather than relying on a "please don't misuse
 this" notice:
 
-- **No free-text "look anyone up" search.** Every command takes exactly the
-  identifiers *you* type in — your own username, your own photos, your own
+- **No free-text search.** Every command takes exactly the
+  identifiers *you* type in: your own username, your own photos, your own
   name. There is no mode that accepts someone else's name and goes hunting for
   their accounts.
 - **No account, no login, no central database.** There's nothing to breach and
@@ -24,11 +24,11 @@ this" notice:
   the request goes straight from your machine to that platform. Nothing is
   proxied or logged by this project.
 - **Opt-out generation, not scraping.** The data-broker module drafts removal
-  letters using brokers' own published opt-out channels — it never scrapes or
+  letters using brokers' own published opt-out channels - it never scrapes or
   stores a live copy of your listing.
 - **Everything is inspectable.** It's a few hundred lines of plain Python.
-  Read `osint_audit/` yourself before trusting it with anything sensitive —
-  that's the point of it being open source.
+  Read `osint_audit/` yourself before trusting it with anything sensitive.
+  (that's the point of it being open source)
 
 ## Install
 
@@ -85,12 +85,12 @@ send each one yourself.
 ## Extending it
 
 - Add platforms to `osint_audit/data/sites.json`.
-- Add brokers to `osint_audit/data/brokers.json` — this list goes stale
+- Add brokers to `osint_audit/data/brokers.json` - this list goes stale
   quickly and PRs to keep it current are welcome.
 - The whole thing is small enough to read end-to-end in about fifteen minutes.
 
 ## License
 
-MIT. Do what you want with it — including forking it to be *more* conservative
-about the safeguards above, which the author would consider a strict
+MIT. Do what you want with it - including forking it to be *more* conservative
+about the safeguards above, which I would consider a strict
 improvement.
