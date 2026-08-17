@@ -1,0 +1,24 @@
+[project]
+name = "osint-self-audit"
+version = "0.1.0"
+description = "A local-first, account-free tool to audit your own public digital footprint."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31",
+    "Pillow>=10.0",
+]
+
+[project.scripts]
+osint-audit = "osint_audit.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["osint_audit*"]
+
+[tool.setuptools.package-data]
+osint_audit = ["data/*.json"]

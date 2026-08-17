@@ -1,0 +1,18 @@
+{
+  "_comment": "Known people-search / data-broker sites and their legitimate opt-out mechanisms. This tool GENERATES a request using the broker's own process (or a CCPA/GDPR-style template letter) -- it never scrapes broker sites itself.",
+  "brokers": [
+    {"name": "Whitepages",   "optout_url": "https://www.whitepages.com/suppression-requests", "method": "form"},
+    {"name": "Spokeo",       "optout_url": "https://www.spokeo.com/optout", "method": "form"},
+    {"name": "BeenVerified", "optout_url": "https://www.beenverified.com/app/optout/search", "method": "form"},
+    {"name": "Intelius",     "optout_url": "https://www.intelius.com/opt-out/submit/", "method": "form"},
+    {"name": "PeopleFinders","optout_url": "https://www.peoplefinders.com/manage", "method": "form"},
+    {"name": "MyLife",       "optout_url": "https://www.mylife.com/ccpa/index.pubview", "method": "form"},
+    {"name": "Radaris",      "optout_url": "https://radaris.com/control/privacy", "method": "form"},
+    {"name": "TruePeopleSearch", "optout_url": "https://www.truepeoplesearch.com/removal", "method": "form"},
+    {"name": "FastPeopleSearch", "optout_url": "https://www.fastpeoplesearch.com/removal", "method": "form"},
+    {"name": "USSearch",     "optout_url": "https://www.ussearch.com/opt-out/", "method": "form"},
+    {"name": "PeopleLooker", "optout_url": "https://www.peoplelooker.com/opt-out", "method": "form"},
+    {"name": "Acxiom (via privacy portal)", "optout_url": "https://www.acxiom.com/privacy/us-consumer-choices/", "method": "form"}
+  ],
+  "note": "Coverage changes frequently and this list will go stale -- treat it as a starting point, not a guarantee of completeness. Consider also filing a single opt-out through the Yael Consumer Reports/Privacy Rights Clearinghouse-style aggregator services if you'd rather not do each one by hand, or check your state's Attorney General site for a current registry (California, and a growing number of other states, maintain official data-broker registries)."
+}

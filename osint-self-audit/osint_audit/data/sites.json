@@ -1,0 +1,21 @@
+{
+  "_comment": "URL patterns for common platforms. {u} is replaced with the username. Checked with a HEAD/GET request against your OWN handle only -- this tool never accepts a target other than the identifiers you type in yourself.",
+  "sites": [
+    {"name": "GitHub",     "url": "https://github.com/{u}",              "not_found_status": [404]},
+    {"name": "GitLab",     "url": "https://gitlab.com/{u}",              "not_found_status": [404]},
+    {"name": "Reddit",     "url": "https://www.reddit.com/user/{u}/about.json", "not_found_status": [404]},
+    {"name": "X (Twitter)","url": "https://x.com/{u}",                   "not_found_status": [404]},
+    {"name": "Instagram",  "url": "https://www.instagram.com/{u}/",      "not_found_status": [404]},
+    {"name": "Mastodon (mastodon.social)", "url": "https://mastodon.social/@{u}", "not_found_status": [404]},
+    {"name": "TikTok",     "url": "https://www.tiktok.com/@{u}",         "not_found_status": [404]},
+    {"name": "Pinterest",  "url": "https://www.pinterest.com/{u}/",      "not_found_status": [404]},
+    {"name": "Twitch",     "url": "https://www.twitch.tv/{u}",           "not_found_status": [404]},
+    {"name": "Steam",      "url": "https://steamcommunity.com/id/{u}",   "not_found_status": [404]},
+    {"name": "Medium",     "url": "https://medium.com/@{u}",             "not_found_status": [404]},
+    {"name": "DEV.to",     "url": "https://dev.to/{u}",                  "not_found_status": [404]},
+    {"name": "Keybase",    "url": "https://keybase.io/{u}",              "not_found_status": [404]},
+    {"name": "HackerNews", "url": "https://news.ycombinator.com/user?id={u}", "not_found_status": [404]},
+    {"name": "SoundCloud", "url": "https://soundcloud.com/{u}",          "not_found_status": [404]},
+    {"name": "Flickr",     "url": "https://www.flickr.com/people/{u}/",  "not_found_status": [404]}
+  ]
+}
